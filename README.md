@@ -1,6 +1,6 @@
-# 🏠 House Price Prediction using Multiple Linear Regression
+# House Price Prediction using Multiple Linear Regression
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the implementation of **Multiple Linear Regression** to predict house prices based on multiple features. It covers the complete machine learning workflow, including data preprocessing, feature scaling, model training, evaluation, and prediction.
 
@@ -8,7 +8,7 @@ The objective is to understand how multiple independent variables influence the 
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The dataset contains the following features:
 
@@ -21,7 +21,7 @@ The dataset contains the following features:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * NumPy
@@ -32,7 +32,7 @@ The dataset contains the following features:
 
 ---
 
-## 📊 Project Workflow
+## Project Workflow
 
 1. Import required libraries
 2. Load the dataset
@@ -46,7 +46,7 @@ The dataset contains the following features:
 
 ---
 
-## 📈 Model Evaluation
+## Model Evaluation
 
 The model is evaluated using the following metrics:
 
@@ -59,7 +59,7 @@ These metrics help measure the accuracy and performance of the regression model.
 
 ---
 
-## 🔍 Sample Prediction
+## Sample Prediction
 
 **Input**
 
@@ -75,7 +75,7 @@ These metrics help measure the accuracy and performance of the regression model.
 
 ---
 
-## ⚠️ Data Leakage Prevention
+## Data Leakage Prevention
 
 To ensure fair model evaluation, feature scaling is performed **after** the train-test split.
 
@@ -88,7 +88,7 @@ The scaler is fitted only on the training data and then applied to the test data
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 House-Price-Prediction/
@@ -110,7 +110,7 @@ House-Price-Prediction/
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 * Train the model on a larger real-world housing dataset.
 * Perform feature engineering.
@@ -121,7 +121,7 @@ House-Price-Prediction/
 
 ---
 
-## 📚 Key Machine Learning Concepts Demonstrated
+## Key Machine Learning Concepts Demonstrated
 
 * Multiple Linear Regression
 * Feature Selection
@@ -133,7 +133,7 @@ House-Price-Prediction/
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone this repository.
 
@@ -151,7 +151,7 @@ pip install -r requirements.txt
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Ayan Ghosh**
 
@@ -161,6 +161,6 @@ Jadavpur University
 
 ---
 
-## ⭐ Acknowledgements
+## Acknowledgements
 
 This project was built as part of my Machine Learning learning journey to strengthen my understanding of regression algorithms, preprocessing techniques, and predictive modeling using Python and Scikit-learn.
